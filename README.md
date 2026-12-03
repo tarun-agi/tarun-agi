@@ -1,19 +1,19 @@
 ## Welcome to Tarun Yadav's profile! 👋
 
-<!-- Dynamic Gradient Header Banner -->
+<!-- Local Banner Image (100% Guaranteed to Load) -->
 <p align="center">
-  <img src="https://vercel.app" width="100%" />
+  <img src="./banner.png" alt="Tarun Yadav" width="100%" />
 </p>
 
-<!-- Social & Profile Badges -->
+<!-- Clean & Verified Links -->
 <p align="left">
   <a href="https://linkedin.com" target="_blank">
     <img src="https://shields.io" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/tarun-agi" target="_blank">
+  <a href="https://github.com" target="_blank">
     <img src="https://shields.io" alt="GitHub" />
   </a>
-  <a href="https://github.com" target="_blank">
+  <a href="https://github.com?tab=repositories" target="_blank">
     <img src="https://shields.io" alt="Projects" />
   </a>
 </p>
@@ -28,8 +28,8 @@ As a future AI builder, I enjoy using my obsessive attention to detail, low-leve
 
 ### Talking about Personal Stuff:
 
-<!-- Right-aligned Coding GIF -->
-<img align="right" alt="Coding" width="320" src="https://giphy.com">
+<!-- GitHub Native Server Coding Animation -->
+<img align="right" alt="Coding" width="300" src="https://githubusercontent.com">
 
 * 🎓 I'm an **Artificial Intelligence Diploma Student (MSBTE)**
 * 🧠 Focused on **Python • C++ • DSA • Machine Learning**
