@@ -1,3 +1,4 @@
+
 <!-- Banner Image (Ensure banner.png is uploaded in your profile repo) -->
 <p align="center">
   <img src="./banner.png" alt="Tarun Yadav Banner" width="100%" />
@@ -38,16 +39,6 @@ As an AI builder, I combine obsessive attention to detail with a deep-tech minds
 * 🤝 Open to collaborating on **open-source AI tools and deep-tech projects**
 
 <br clear="right"/>
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Tech Focus |
-| :--- | :--- | :--- |
-| **[AladdinLite](https://github.com)** | Lightweight AI & FinTech analytical engine designed for fast market intelligence and risk modeling. | `Python` `ML` `FinTech` |
-| **[BARM](https://github.com)** | Automated risk management and quantitative modeling engine built for high-precision decision workflows. | `Python` `C++` `Algorithms` |
-| **[DSA & Core C++](https://github.com)** | Implementations of foundational data structures, memory management, and OOP concepts from scratch. | `C++` `DSA` |
 
 ---
 
