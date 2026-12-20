@@ -1,26 +1,21 @@
+\<!-- ==================== PROFILE BANNER ==================== -->
 
-<!-- ==================== PROFILE BANNER ==================== -->
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/tarun-agi/tarun-agi/main/banner.jpg](https://raw.githubusercontent.com/tarun-agi/tarun-agi/main/banner.jpg)"        alt="Tarun Yadav Banner"        width="100%" /> \</p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tarun-agi/tarun-agi/main/banner.png"
-       alt="Tarun Yadav Banner"
-       width="100%" />
-</p>
+\<h1 align="center">Hi there, I'm Tarun Yadav 👋\</h1>
 
-<h1 align="center">Hi there, I'm Tarun Yadav 👋</h1>
+\<h3 align="center">
+&#x20; AI & ML Engineering Student • Deep-Tech Builder • Exploring AGI & Autonomous Systems
+\</h3>
 
-<h3 align="center">
-  AI & ML Engineering Student • Deep-Tech Builder • Exploring AGI & Autonomous Systems
-</h3>
-
-<p align="center">
-  <a href="https://github.com/tarun-agi">
-    <img src="https://img.shields.io/badge/GitHub-tarun--agi-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://github.com/tarun-agi?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-Explore-blue?style=for-the-badge&logo=github" alt="Projects"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/tarun-agi](https://github.com/tarun-agi)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-tarun--agi-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-tarun--agi-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/tarun-agi?tab=repositories](https://github.com/tarun-agi?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/Projects-Explore-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/Projects-Explore-blue?style=for-the-badge\&logo=github)" alt="Projects"/>
+&#x20; \</a>
+\</p>
 
 ---
 
@@ -54,29 +49,29 @@ As an aspiring AI builder, I focus on combining theoretical knowledge, practical
 
 ### 💻 Programming Languages
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
-</p>
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>
+&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)" alt="C++"/>
+&#x20; \<img src="[https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)" alt="C"/>
+\</p>
 
 ### 🧠 AI, Machine Learning & Data
 
-<p align="left">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit Learn"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-</p>
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)" alt="PyTorch"/>
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy"/>
+&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit Learn"/>
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>
+\</p>
 
 ### ⚙️ Tools & Platforms
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-</p>
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"/>
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" alt="Linux"/>
+&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code"/>
+\</p>
 
 ---
 
@@ -101,30 +96,30 @@ Some areas I work on:
 
 Explore my repositories:
 
-<p align="center">
-  <a href="https://github.com/tarun-agi?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/tarun-agi?tab=repositories](https://github.com/tarun-agi?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore Repositories"/>
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img height="180em"
-       src="https://github-readme-stats.vercel.app/api?username=tarun-agi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
-       alt="Tarun's GitHub Stats"/>
-  <img height="180em"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarun-agi&layout=compact&theme=tokyonight&hide_border=true"
-       alt="Top Languages"/>
-</p>
+\<p align="center">
+&#x20; \<img height="180em"
+&#x20;      src="[https://github-readme-stats.vercel.app/api?username=tarun-agi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=tarun-agi\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)"
+&#x20;      alt="Tarun's GitHub Stats"/>
+&#x20; \<img height="180em"
+&#x20;      src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tarun-agi&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=tarun-agi\&layout=compact\&theme=tokyonight\&hide_border=true)"
+&#x20;      alt="Top Languages"/>
+\</p>
 
-<p align="center">
-  <img width="95%"
-       src="https://streak-stats.demolab.com?user=tarun-agi&theme=tokyonight&hide_border=true"
-       alt="GitHub Contribution Streak"/>
-</p>
+\<p align="center">
+&#x20; \<img width="95%"
+&#x20;      src="[https://streak-stats.demolab.com?user=tarun-agi&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=tarun-agi\&theme=tokyonight\&hide_border=true)"
+&#x20;      alt="GitHub Contribution Streak"/>
+\</p>
 
 ---
 
@@ -142,15 +137,15 @@ I believe the future belongs to those who don't just use technology — they und
 
 I'm always interested in connecting with developers, AI enthusiasts, researchers and fellow builders.
 
-<p align="center">
-  <a href="https://github.com/tarun-agi">
-    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://github.com/tarun-agi?tab=repositories">
-    <img src="https://img.shields.io/badge/Open_Source-Explore_Projects-2ea44f?style=for-the-badge&logo=github" alt="Open Source"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/tarun-agi](https://github.com/tarun-agi)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/tarun-agi?tab=repositories](https://github.com/tarun-agi?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/Open_Source-Explore_Projects-2ea44f?style=for-the-badge&logo=github](https://img.shields.io/badge/Open_Source-Explore_Projects-2ea44f?style=for-the-badge\&logo=github)" alt="Open Source"/>
+&#x20; \</a>
+\</p>
 
-<p align="center">
-  <b>Think Deep. Build Bold. Explore Beyond. 🚀</b>
-</p>
+\<p align="center">
+&#x20; \<b>Think Deep. Build Bold. Explore Beyond. 🚀\</b>
+\</p>
