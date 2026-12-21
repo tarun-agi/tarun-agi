@@ -1,1 +1,159 @@
-<!-- ==================== PROFILE BANNER ==================== --> <p align="center"> <img src="https://raw.githubusercontent.com/tarun-agi/tarun-agi/main/banner.jpg" alt="Tarun Yadav Banner" width="100%" /> </p> <h1 align="center">Hi there, I'm Tarun Yadav 👋</h1> <h3 align="center"> AI & ML Engineering Student • Deep-Tech Builder • Exploring AGI & Autonomous Systems </h3> <p align="center"> <a href="https://github.com/tarun-agi"> <img src="https://img.shields.io/badge/GitHub-tarun--agi-181717?style=for-the-badge&logo=github" alt="GitHub"/> </a> <a href="https://github.com/tarun-agi?tab=repositories"> <img src="https://img.shields.io/badge/Projects-Explore-blue?style=for-the-badge&logo=github" alt="Projects"/> </a> </p> --- ## 🧠 About Me I am an **Artificial Intelligence & Machine Learning Diploma Student** passionate about building future-ready intelligent systems and pioneering technology solutions that solve real-world problems. Rather than limiting myself to traditional software development, my primary interests lie in the next frontier of computing: - **Artificial General Intelligence (AGI)** - **Artificial Superintelligence (ASI)** - **Autonomous Agents and Intelligent Systems** - **Low-Level Computing and Optimization** - **AI Research and Experimental Engineering** As an aspiring AI builder, I focus on combining theoretical knowledge, practical engineering, and ambitious ideas to transform concepts into working systems. ### 🚀 Current Focus - 🎓 Pursuing a **Diploma in AI & ML (MSBTE)** - 💻 Learning and building with **Python, C++, C and Data Structures & Algorithms** - 🧠 Exploring **AGI, ASI and Autonomous Agents** - ⚡ Building AI & FinTech projects (**AladdinLite, BARM**) - 🏗 Developing experimental deep-tech systems - 🏆 Participating in hackathons (**Bit N Build '26**) - 🤝 Open to collaborating on open-source AI tools and deep-tech projects --- ## 🛠 Core Tech Stack ### 💻 Programming Languages <p align="left">  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/> </p> ### 🧠 AI, Machine Learning & Data <p align="left">  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit Learn"/>  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/> </p> ### ⚙ Tools & Platforms <p align="left">  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/> </p> --- ## 🚀 Projects & Engineering I enjoy building practical applications and experimenting with ambitious engineering concepts. Some areas I work on: - 🤖 Artificial Intelligence & Machine Learning - 🧩 Data Structures and Algorithms - 🔐 Software Security and Build Verification - 📊 Financial Technology and AI-powered systems - 🌐 Full-Stack Application Development **Current and experimental projects:** - **AladdinLite** — FinTech project - **BARM** — Experimental project - **Quorum** — Software Build Trust Verification System - **Cineverse** — Movie Reviewing and Recommendation Database Explore my repositories: <p align="center">  <a href="https://github.com/tarun-agi?tab=repositories">  <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>  </a> </p> --- ## 📊 GitHub Analytics <p align="center">  <img height="180em"  src="https://github-readme-stats.vercel.app/api?username=tarun-agi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"  alt="Tarun's GitHub Stats"/>  <img height="180em"  src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarun-agi&layout=compact&theme=tokyonight&hide_border=true"  alt="Top Languages"/> </p> <p align="center">  <img width="95%"  src="https://streak-stats.demolab.com?user=tarun-agi&theme=tokyonight&hide_border=true"  alt="GitHub Contribution Streak"/> </p> --- ## 🎯 Vision > Building beyond today's limitations. Exploring tomorrow's possibilities. My long-term ambition is to understand intelligence at its deepest levels and contribute to the development of increasingly capable, autonomous and intelligent systems. I believe the future belongs to those who don't just use technology — they understand it, experiment with it, and build what comes next. --- ## 🤝 Let's Connect I'm always interested in connecting with developers, AI enthusiasts, researchers and fellow builders. <p align="center"> <a href="https://github.com/tarun-agi"> <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" alt="GitHub"/> </a> <a href="https://github.com/tarun-agi?tab=repositories"> <img src="https://img.shields.io/badge/Open_Source-Explore_Projects-2ea44f?style=for-the-badge&logo=github" alt="Open Source"/> </a> </p> <p align="center"> <b>Think Deep. Build Bold. Explore Beyond. 🚀</b> </p> 
+
+<!-- ==================== PROFILE BANNER ==================== -->
+
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/tarun-agi/tarun-agi/main/banner.jpg"
+    alt="Tarun Yadav Banner"
+    width="100%"
+  />
+</p>
+
+<h1 align="center">Hi there, I'm Tarun Yadav 👋</h1>
+
+<h3 align="center">
+  AI & ML Engineering Student • Deep-Tech Builder • Exploring AGI & Autonomous Systems
+</h3>
+
+<p align="center">
+  <a href="https://github.com/tarun-agi">
+    <img src="https://img.shields.io/badge/GitHub-tarun--agi-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://github.com/tarun-agi?tab=repositories">
+    <img src="https://img.shields.io/badge/Projects-Explore-blue?style=for-the-badge&logo=github" alt="Projects"/>
+  </a>
+</p>
+
+---
+
+## 🧠 About Me
+
+I am an **Artificial Intelligence & Machine Learning Diploma Student** passionate about building future-ready intelligent systems and pioneering technology solutions that solve real-world problems.
+
+Rather than limiting myself to traditional software development, my primary interests lie in the next frontier of computing:
+
+- **Artificial General Intelligence (AGI)**
+- **Artificial Superintelligence (ASI)**
+- **Autonomous Agents and Intelligent Systems**
+- **Low-Level Computing and Optimization**
+- **AI Research and Experimental Engineering**
+
+As an aspiring AI builder, I focus on combining theoretical knowledge, practical engineering, and ambitious ideas to transform concepts into working systems.
+
+### 🚀 Current Focus
+
+- 🎓 Pursuing a **Diploma in AI & ML (MSBTE)**
+- 💻 Learning and building with **Python, C++, C and Data Structures & Algorithms**
+- 🧠 Exploring **AGI, ASI and Autonomous Agents**
+- ⚡ Building AI & FinTech projects (**AladdinLite, BARM**)
+- 🏗️ Developing experimental deep-tech systems
+- 🏆 Participating in hackathons (**Bit N Build '26**)
+- 🤝 Open to collaborating on open-source AI tools and deep-tech projects
+
+---
+
+## 🛠️ Core Tech Stack
+
+### 💻 Programming Languages
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+</p>
+
+### 🧠 AI, Machine Learning & Data
+
+<p align="left">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit Learn"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+</p>
+
+### ⚙️ Tools & Platforms
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+</p>
+
+---
+
+## 🚀 Projects & Engineering
+
+I enjoy building practical applications and experimenting with ambitious engineering concepts.
+
+Some areas I work on:
+
+- 🤖 Artificial Intelligence & Machine Learning
+- 🧩 Data Structures and Algorithms
+- 🔐 Software Security and Build Verification
+- 📊 Financial Technology and AI-powered systems
+- 🌐 Full-Stack Application Development
+
+**Current and experimental projects:**
+
+- **AladdinLite** — FinTech project
+- **BARM** — Experimental project
+- **Quorum** — Software Build Trust Verification System
+- **Cineverse** — Movie Reviewing and Recommendation Database
+
+Explore my repositories:
+
+<p align="center">
+  <a href="https://github.com/tarun-agi?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"/>
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180em"
+       src="https://github-readme-stats.vercel.app/api?username=tarun-agi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+       alt="Tarun's GitHub Stats"/>
+  <img height="180em"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarun-agi&layout=compact&theme=tokyonight&hide_border=true"
+       alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img width="95%"
+       src="https://streak-stats.demolab.com?user=tarun-agi&theme=tokyonight&hide_border=true"
+       alt="GitHub Contribution Streak"/>
+</p>
+
+---
+
+## 🎯 Vision
+
+> Building beyond today's limitations. Exploring tomorrow's possibilities.
+
+My long-term ambition is to understand intelligence at its deepest levels and contribute to the development of increasingly capable, autonomous and intelligent systems.
+
+I believe the future belongs to those who don't just use technology — they understand it, experiment with it, and build what comes next.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, AI enthusiasts, researchers and fellow builders.
+
+<p align="center">
+  <a href="https://github.com/tarun-agi">
+    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://github.com/tarun-agi?tab=repositories">
+    <img src="https://img.shields.io/badge/Open_Source-Explore_Projects-2ea44f?style=for-the-badge&logo=github" alt="Open Source"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>Think Deep. Build Bold. Explore Beyond. 🚀</b>
+</p>
