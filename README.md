@@ -1,19 +1,22 @@
 <!-- ==================== PROFILE BANNER ==================== -->
 
-
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/tarun-agi/tarun-agi/main/banner.jpg"
-    alt="Tarun Yadav Banner"
+    alt="Tarun Yadav - AI & ML Developer"
     width="100%"
   />
 </p>
 
-<h1 align="center">Hi there, I'm Tarun Yadav 👋</h1>
+<h1 align="center">Hi, I'm Tarun Yadav 👋</h1>
 
 <h3 align="center">
-  AI & ML Engineering Student • Deep-Tech Builder • Exploring AGI & Autonomous Systems
+  AI & ML Engineering Student | Aspiring AI Engineer | Deep-Tech Enthusiast
 </h3>
+
+<p align="center">
+  Exploring Intelligent Systems, Autonomous Agents, AGI & Emerging Technologies.
+</p>
 
 <p align="center">
   <a href="https://github.com/tarun-agi">
@@ -28,50 +31,64 @@
 
 ## 🧠 About Me
 
-I am an **Artificial Intelligence & Machine Learning Diploma Student** passionate about building future-ready intelligent systems and pioneering technology solutions that solve real-world problems.
+I'm an **Artificial Intelligence & Machine Learning Diploma Student** passionate about software engineering, intelligent systems, and emerging technologies.
 
-Rather than limiting myself to traditional software development, my primary interests lie in the next frontier of computing:
+I enjoy exploring how technology works beneath the surface, developing practical applications, and experimenting with ideas that could shape the future of computing.
 
-- **Artificial General Intelligence (AGI)**
-- **Artificial Superintelligence (ASI)**
-- **Autonomous Agents and Intelligent Systems**
-- **Low-Level Computing and Optimization**
-- **AI Research and Experimental Engineering**
+My primary areas of interest include:
 
-As an aspiring AI builder, I focus on combining theoretical knowledge, practical engineering, and ambitious ideas to transform concepts into working systems.
+- Artificial Intelligence & Machine Learning
+- Artificial General Intelligence (AGI) & Artificial Superintelligence (ASI)
+- Autonomous Agents and Intelligent Systems
+- Data Structures & Algorithms
+- Software Security and System Engineering
+- Low-Level Computing and Performance Optimization
 
-### 🚀 Current Focus
+I believe in learning by building, experimenting, and continuously improving my engineering skills.
 
-- 🎓 Pursuing a **Diploma in AI & ML (MSBTE)**
-- 💻 Learning and building with **Python, C++, C and Data Structures & Algorithms**
-- 🧠 Exploring **AGI, ASI and Autonomous Agents**
-- ⚡ Building AI & FinTech projects (**AladdinLite, BARM**)
-- 🏗️ Developing experimental deep-tech systems
-- 🏆 Participating in hackathons (**Bit N Build '26**)
-- 🤝 Open to collaborating on open-source AI tools and deep-tech projects
+### 🚀 Currently Focusing On
+
+- 🎓 Pursuing a Diploma in AI & ML (MSBTE).
+- 💻 Strengthening programming fundamentals and problem-solving skills.
+- 🧠 Exploring AI, ML, AGI, ASI and Autonomous Agents.
+- ⚡ Experimenting with FinTech and AI-based projects (AladdinLite, BARM).
+- 🔐 Exploring software security and build verification systems.
+- 🏆 Participating in hackathons and collaborative development.
+- 🤝 Open to learning, open-source contributions and meaningful collaborations.
 
 ---
 
-## 🛠️ Core Tech Stack
+## 🛠️ Technical Skills
+
+**Current proficiency:** Beginner to Intermediate.
+
+I'm continuously improving my technical knowledge through hands-on projects, experimentation and consistent learning.
 
 ### 💻 Programming Languages
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
 </p>
 
-### 🧠 AI, Machine Learning & Data
+### 🧠 AI, Machine Learning & Data Science
 
 <p align="left">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit Learn"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn"/>
 </p>
 
-### ⚙️ Tools & Platforms
+### 🗄️ Databases
+
+<p align="left">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+</p>
+
+### ⚙️ Developer Tools & Platforms
 
 <p align="left">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
@@ -84,24 +101,25 @@ As an aspiring AI builder, I focus on combining theoretical knowledge, practical
 
 ## 🚀 Projects & Engineering
 
-I enjoy building practical applications and experimenting with ambitious engineering concepts.
+I focus on developing practical software applications while exploring experimental concepts in AI, security, and systems engineering.
 
-Some areas I work on:
+### Selected Projects
 
-- 🤖 Artificial Intelligence & Machine Learning
-- 🧩 Data Structures and Algorithms
-- 🔐 Software Security and Build Verification
-- 📊 Financial Technology and AI-powered systems
-- 🌐 Full-Stack Application Development
+| Project | Description |
+|---|---|
+| **AladdinLite** | FinTech project exploring financial technology solutions. |
+| **BARM** | Experimental project focused on building and exploring new ideas. |
+| **Quorum** | Software Build Trust Verification System exploring reproducible builds, cryptographic attestations and hash verification. |
+| **Cineverse** | Movie Reviewing and Recommendation Database with database-driven functionality. |
 
-**Current and experimental projects:**
+### Areas of Development
 
-- **AladdinLite** — FinTech project
-- **BARM** — Experimental project
-- **Quorum** — Software Build Trust Verification System
-- **Cineverse** — Movie Reviewing and Recommendation Database
-
-Explore my repositories:
+- 🤖 AI & Machine Learning
+- 🧩 Data Structures & Algorithms
+- 🔐 Software Security & Build Verification
+- 📊 FinTech & Intelligent Applications
+- 🌐 Full-Stack Development
+- ⚙️ Software Engineering & System Design
 
 <p align="center">
   <a href="https://github.com/tarun-agi?tab=repositories">
@@ -116,10 +134,10 @@ Explore my repositories:
 <p align="center">
   <img height="180em"
        src="https://github-readme-stats.vercel.app/api?username=tarun-agi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
-       alt="Tarun's GitHub Stats"/>
+       alt="GitHub Statistics"/>
   <img height="180em"
        src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarun-agi&layout=compact&theme=tokyonight&hide_border=true"
-       alt="Top Languages"/>
+       alt="Most Used Languages"/>
 </p>
 
 <p align="center">
@@ -130,19 +148,23 @@ Explore my repositories:
 
 ---
 
-## 🎯 Vision
+## 🎯 Vision & Long-Term Goals
 
 > Building beyond today's limitations. Exploring tomorrow's possibilities.
 
-My long-term ambition is to understand intelligence at its deepest levels and contribute to the development of increasingly capable, autonomous and intelligent systems.
+My long-term ambition is to understand intelligence at its fundamental levels and contribute to the development of increasingly capable, autonomous and intelligent systems.
 
-I believe the future belongs to those who don't just use technology — they understand it, experiment with it, and build what comes next.
+I'm particularly fascinated by the possibilities of AGI and ASI, the engineering challenges behind advanced intelligence, and the technologies that could make these systems possible.
+
+I want to grow from a developer who builds applications into an engineer capable of researching, designing and building complex intelligent systems.
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Let's Connect & Collaborate
 
-I'm always interested in connecting with developers, AI enthusiasts, researchers and fellow builders.
+I'm always interested in connecting with developers, AI enthusiasts, researchers and fellow technology builders.
+
+Whether it's discussing AI, exploring new technologies, collaborating on open-source projects or sharing knowledge, I'm open to meaningful connections.
 
 <p align="center">
   <a href="https://github.com/tarun-agi">
@@ -156,4 +178,3 @@ I'm always interested in connecting with developers, AI enthusiasts, researchers
 <p align="center">
   <b>Think Deep. Build Bold. Explore Beyond. 🚀</b>
 </p>
-
