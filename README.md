@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/tarun-agi/tarun-agi/main/banner.jpg"
+    src="https://raw.githubusercontent.com/tarun-agi/tarun-agi/main/banner.png"
     alt="Tarun Yadav - AI & ML Developer"
     width="100%"
   />
